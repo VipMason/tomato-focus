@@ -1,0 +1,16 @@
+build/**
+android/**
+ios/**
+linux/**
+macos/**
+windows/**
+lib/**
+test/**
+web/**
+*.apk
+pubspec.yaml
+pubspec.lock
+analysis_options.yaml
+README.md
+*.iml
+.gradle/**
